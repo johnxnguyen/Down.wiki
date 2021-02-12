@@ -7,6 +7,6 @@ For my own memory and to help other collaborators, here is what happens for each
 4. Push the podspec up to CocoaPods
    - e.g. `pod trunk push`
 5. Run the [github_changelog_generator](https://github.com/skywinder/Github-Changelog-Generator) 
-   - e.g. `github_changelog_generator -u iwasrobbed -p Down`
+   - e.g. `github_changelog_generator -u johnxnguyen -p Down`
 6. Commit the `CHANGELOG.md` file changes
 
